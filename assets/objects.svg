@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="objects-title objects-desc">
+<title id="objects-title">文档与页面的实例快照</title>
+<desc id="objects-desc">文档 d1 由作者 a1 撰写，收藏在 f1 中，包含封面 p1 和目录 p2。可与类图逐一对照。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">文档与页面的实例快照</text>
+<text x="1068" y="68" class="stage" text-anchor="end">对象图  /  实例快照</text>
+<path d="M52 96H1068" class="rule"/>
+<rect x="68" y="176" width="268" height="108" rx="0"/>
+<text x="202" y="204" class="object" text-anchor="middle">f1 : 收藏夹</text>
+<path d="M68 220h268"/>
+<text x="82" y="248" class="stage" text-anchor="start">名称 = “参考资料”</text>
+<text x="82" y="272" class="stage" text-anchor="start">创建时间 = 12 月 18 日</text>
+<rect x="68" y="402" width="268" height="108" rx="0"/>
+<text x="202" y="430" class="object" text-anchor="middle">a1 : 作者</text>
+<path d="M68 446h268"/>
+<text x="82" y="474" class="stage" text-anchor="start">姓名 = “林青”</text>
+<text x="82" y="498" class="stage" text-anchor="start">编号 = 7</text>
+<rect x="422" y="278" width="252" height="108" rx="0"/>
+<text x="548" y="306" class="object" text-anchor="middle">d1 : 文档</text>
+<path d="M422 322h252"/>
+<text x="436" y="350" class="stage" text-anchor="start">标题 = “使用手册”</text>
+<text x="436" y="374" class="stage" text-anchor="start">版本 = 3</text>
+<rect x="812" y="176" width="240" height="108" rx="0"/>
+<text x="932" y="204" class="object" text-anchor="middle">p1 : 页面</text>
+<path d="M812 220h240"/>
+<text x="826" y="248" class="stage" text-anchor="start">页码 = 1</text>
+<text x="826" y="272" class="stage" text-anchor="start">内容 = “封面”</text>
+<rect x="812" y="402" width="240" height="108" rx="0"/>
+<text x="932" y="430" class="object" text-anchor="middle">p2 : 页面</text>
+<path d="M812 446h240"/>
+<text x="826" y="474" class="stage" text-anchor="start">页码 = 2</text>
+<text x="826" y="498" class="stage" text-anchor="start">内容 = “目录”</text>
+<path d="M336 242H368Q376 242 376 250V298Q376 306 384 306H422 M336 468H368Q376 468 376 460V366Q376 358 384 358H422 M674 306H734Q742 306 742 298V250Q742 242 750 242H812 M674 358H734Q742 358 742 366V460Q742 468 750 468H812"/>
+<text x="552" y="258" class="stage" text-anchor="middle">当前版本</text>
+<path d="M264 208L520 149" class="guide"/>
+<circle class="pin" cx="264" cy="208" r="3.5"/>
+<text x="530" y="154" class="key" text-anchor="start">实例名与类型</text>
+<path d="M742 424L620 471" class="guide"/>
+<circle class="pin" cx="742" cy="424" r="3.5"/>
+<text x="610" y="476" class="key" text-anchor="end">对象链接</text>
+<path d="M908 284L896 331" class="guide"/>
+<circle class="pin" cx="908" cy="284" r="3.5"/>
+<text x="896" y="352" class="key" text-anchor="middle">属性取值</text>
+<path d="M174 402L218 365" class="guide"/>
+<circle class="pin" cx="174" cy="402" r="3.5"/>
+<text x="218" y="356" class="key" text-anchor="middle">实例</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">这里记录同一时刻的五个对象。p1 和 p2 是同一类的不同实例，属性取值也不同。</text>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="496" viewBox="0 0 1120 496" role="img" aria-labelledby="class-relations-title class-relations-desc">
+  <title id="class-relations-title">类之间的关系</title>
+  <desc id="class-relations-desc">上排依次为实线关联、虚线开口箭头依赖、实线空心三角泛化。下排依次为空心菱形聚合、实心菱形组合、虚线空心三角实现。菱形在整体端，三角指向父类或接口。</desc>
+  <defs>
+    <style>
+      svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+      text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37; text-anchor: middle }
+      .heading { font-size: 34px; font-weight: 700; text-anchor: start }
+      .note { font-size: 12px; font-weight: 400; fill: #505d67 }
+      .index { fill: #505d67; font-weight: 500 }
+      path, rect { fill: none; stroke: #39444e; stroke-width: 1.5; stroke-linejoin: round }
+      .rule { stroke: #dce1e4; stroke-width: 1 }
+      .dash { stroke-dasharray: 4 4 }
+      .filled { fill: #39444e }
+      @media (max-width: 960px) {
+        path, rect { stroke-width: 1.8 }
+        text { font-size: 16px }
+        .note { font-size: 13px }
+      }
+    </style>
+    <g id="class-box">
+      <rect width="100" height="84" rx="4"/>
+      <path d="M0 34H100M0 59H100"/>
+    </g>
+    <g id="class-pair">
+      <use href="#class-box"/>
+      <use href="#class-box" x="204"/>
+    </g>
+    <path id="triangle" d="M204 42 188 33V51Z"/>
+    <g id="whole-part">
+      <use href="#class-pair"/>
+      <text x="50" y="22">部分类</text>
+      <text x="254" y="22">整体类</text>
+      <path d="M100 42H176"/>
+    </g>
+  </defs>
+  <rect width="1120" height="496" style="fill:white;stroke:none"/>
+  <text x="52" y="70" class="heading">类之间的关系</text>
+  <path class="rule" d="M52 98H1068M52 290H1068"/>
+  <g transform="translate(52 126)">
+    <use href="#class-pair"/>
+    <text x="50" y="22">类 A</text>
+    <text x="254" y="22">类 B</text>
+    <path d="M100 42H204"/>
+    <text x="152" y="116"><tspan class="index">(a) </tspan>关联关系</text>
+    <text x="152" y="140" class="note">实线连接彼此有关联的两个类</text>
+  </g>
+  <g transform="translate(408 126)">
+    <use href="#class-pair"/>
+    <text x="50" y="22">类 A</text>
+    <text x="254" y="22">类 B</text>
+    <path class="dash" d="M100 42H204"/>
+    <path d="M194 37 204 42 194 47"/>
+    <text x="152" y="116"><tspan class="index">(b) </tspan>依赖关系</text>
+    <text x="152" y="140" class="note">虚线开口箭头指向被使用的类 B</text>
+  </g>
+  <g transform="translate(764 126)">
+    <use href="#class-pair"/>
+    <text x="50" y="22">子类</text>
+    <text x="254" y="22">父类</text>
+    <path d="M100 42H188"/>
+    <use href="#triangle"/>
+    <text x="152" y="116"><tspan class="index">(c) </tspan>泛化关系</text>
+    <text x="152" y="140" class="note">实线连接空心三角，指向父类</text>
+  </g>
+  <g transform="translate(52 318)">
+    <use href="#whole-part"/>
+    <path d="M176 42 190 34 204 42 190 50Z"/>
+    <text x="152" y="116"><tspan class="index">(d) </tspan>聚合关系</text>
+    <text x="152" y="140" class="note">空心菱形在整体端，部分可独立存在</text>
+  </g>
+  <g transform="translate(408 318)">
+    <use href="#whole-part"/>
+    <path class="filled" d="M176 42 190 34 204 42 190 50Z"/>
+    <text x="152" y="116"><tspan class="index">(e) </tspan>组合关系</text>
+    <text x="152" y="140" class="note">实心菱形在整体端，部分由整体独占</text>
+  </g>
+  <g transform="translate(764 318)">
+    <use href="#class-pair"/>
+    <text x="50" y="22">实现类</text>
+    <text x="254" y="22">接口</text>
+    <path class="dash" d="M100 42H188"/>
+    <use href="#triangle"/>
+    <text x="152" y="116"><tspan class="index">(f) </tspan>实现关系</text>
+    <text x="152" y="140" class="note">虚线连接空心三角，指向接口</text>
+  </g>
+</svg>

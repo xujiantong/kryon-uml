@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="lanes-title lanes-desc">
+<title id="lanes-title">提交与保存文件</title>
+<desc id="lanes-desc">界面、保存服务、文件存储各占一条泳道。写入前先检查权限，成功后再把版本号返回界面。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="lanes-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">提交与保存文件</text>
+<text x="1068" y="68" class="stage" text-anchor="end">活动图  /  泳道分工</text>
+<path d="M52 96H1068" class="rule"/>
+<rect x="56" y="152" width="1008" height="420" rx="0"/>
+<path d="M180 152V572M56 292H1064M56 432H1064"/>
+<text x="118" y="226" text-anchor="middle">操作界面</text>
+<text x="118" y="366" text-anchor="middle">保存服务</text>
+<text x="118" y="506" text-anchor="middle">文件存储</text>
+<g transform="translate(216 222)"><circle r="9" class="dot"/></g>
+<path d="M225 222H260" marker-end="url(#lanes-head)"/>
+<g transform="translate(260 222)">
+  <rect y="-28" width="140" height="56" rx="8"/>
+  <text x="70" y="5" text-anchor="middle">提交文件</text>
+</g>
+<path d="M330 250V334" marker-end="url(#lanes-head)"/>
+<g transform="translate(258 362)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="5" text-anchor="middle">检查写入权限</text>
+</g>
+<path d="M402 362H482" marker-end="url(#lanes-head)"/>
+<g transform="translate(534 362)">
+  <path d="M-52 0 0 -42 52 0 0 42Z"/>
+  <text x="0" y="-5" text-anchor="middle">允许</text>
+  <text x="0" y="18" text-anchor="middle">写入？</text>
+</g>
+<path d="M534 320V250" marker-end="url(#lanes-head)"/>
+<g transform="translate(462 222)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="5" text-anchor="middle">提示权限不足</text>
+</g>
+<text x="548" y="276" class="small" text-anchor="start">[否]</text>
+<path d="M606 222H635" marker-end="url(#lanes-head)"/>
+<g transform="translate(646 222)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M586 362H736Q744 362 744 370V474" marker-end="url(#lanes-head)"/>
+<text x="652" y="352" class="small" text-anchor="middle">[是]</text>
+<g transform="translate(668 502)">
+  <rect y="-28" width="152" height="56" rx="8"/>
+  <text x="76" y="5" text-anchor="middle">写入新版本</text>
+</g>
+<path d="M820 502H936Q944 502 944 494V390" marker-end="url(#lanes-head)"/>
+<g transform="translate(870 362)">
+  <rect y="-28" width="148" height="56" rx="8"/>
+  <text x="74" y="5" text-anchor="middle">返回版本号</text>
+</g>
+<path d="M944 334V250" marker-end="url(#lanes-head)"/>
+<g transform="translate(870 222)">
+  <rect y="-28" width="148" height="56" rx="8"/>
+  <text x="74" y="5" text-anchor="middle">显示保存成功</text>
+</g>
+<path d="M1018 222H1033" marker-end="url(#lanes-head)"/>
+<g transform="translate(1044 222)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M118 152L118 139" class="guide"/>
+<circle class="pin" cx="118" cy="152" r="3.5"/>
+<text x="118" y="130" class="key" text-anchor="middle">泳道</text>
+<path d="M744 432L794 401" class="guide"/>
+<circle class="pin" cx="744" cy="432" r="3.5"/>
+<text x="804" y="406" class="key" text-anchor="start">跨泳道交接</text>
+<path d="M180 500L358 557" class="guide"/>
+<circle class="pin" cx="180" cy="500" r="3.5"/>
+<text x="368" y="562" class="key" text-anchor="start">责任边界</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">沿箭头追踪谁在执行。权限不足时，界面直接提示原因，存储泳道不会收到写入请求。</text>
+</svg>

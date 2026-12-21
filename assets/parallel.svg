@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="parallel-title parallel-desc">
+<title id="parallel-title">文件导出前的并行检查</title>
+<desc id="parallel-desc">内容、版式和引用并行检查。等三项结果都到齐后，再决定展示问题还是允许导出。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="parallel-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">文件导出前的并行检查</text>
+<text x="1068" y="68" class="stage" text-anchor="end">活动图  /  并行检查</text>
+<path d="M52 96H1068" class="rule"/>
+<g transform="translate(64 340)"><circle r="9" class="dot"/></g>
+<path d="M73 340H112" marker-end="url(#parallel-head)"/>
+<g transform="translate(112 340)">
+  <rect y="-28" width="156" height="56" rx="8"/>
+  <text x="78" y="-3" text-anchor="middle">加载文件</text>
+  <text x="78" y="17" class="small" text-anchor="middle">生成检查快照</text>
+</g>
+<path d="M268 340H328" marker-end="url(#parallel-head)"/>
+<rect x="328" y="178" width="8" height="324" rx="0" class="dot"/>
+<path d="M336 196H408" marker-end="url(#parallel-head)"/>
+<g transform="translate(408 196)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">校验内容</text>
+  <text x="92" y="17" class="small" text-anchor="middle">查找缺失字段</text>
+</g>
+<path d="M592 196H660" marker-end="url(#parallel-head)"/>
+<path d="M336 340H408" marker-end="url(#parallel-head)"/>
+<g transform="translate(408 340)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">检查版式</text>
+  <text x="92" y="17" class="small" text-anchor="middle">检查边界溢出</text>
+</g>
+<path d="M592 340H660" marker-end="url(#parallel-head)"/>
+<path d="M336 484H408" marker-end="url(#parallel-head)"/>
+<g transform="translate(408 484)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">检查引用</text>
+  <text x="92" y="17" class="small" text-anchor="middle">验证外部链接</text>
+</g>
+<path d="M592 484H660" marker-end="url(#parallel-head)"/>
+<rect x="660" y="178" width="8" height="324" rx="0" class="dot"/>
+<path d="M668 340H716" marker-end="url(#parallel-head)"/>
+<g transform="translate(716 340)">
+  <rect y="-28" width="152" height="56" rx="8"/>
+  <text x="76" y="-3" text-anchor="middle">汇总结果</text>
+  <text x="76" y="17" class="small" text-anchor="middle">合并三项检查</text>
+</g>
+<path d="M868 340H912" marker-end="url(#parallel-head)"/>
+<g transform="translate(964 340)">
+  <path d="M-52 0 0 -42 52 0 0 42Z"/>
+  <text x="0" y="-5" text-anchor="middle">存在</text>
+  <text x="0" y="18" text-anchor="middle">问题？</text>
+</g>
+<path d="M964 298V224" marker-end="url(#parallel-head)"/>
+<g transform="translate(892 196)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="5" text-anchor="middle">展示问题清单</text>
+</g>
+<text x="976" y="264" class="small" text-anchor="start">[是]</text>
+<path d="M964 382V456" marker-end="url(#parallel-head)"/>
+<g transform="translate(892 484)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="5" text-anchor="middle">允许导出</text>
+</g>
+<text x="976" y="424" class="small" text-anchor="start">[否]</text>
+<path d="M964 168V143" marker-end="url(#parallel-head)"/>
+<g transform="translate(964 132)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M964 512V537" marker-end="url(#parallel-head)"/>
+<g transform="translate(964 548)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M332 206L222 145" class="guide"/>
+<circle class="pin" cx="332" cy="206" r="3.5"/>
+<text x="212" y="150" class="key" text-anchor="end">分叉</text>
+<path d="M664 206L752 145" class="guide"/>
+<circle class="pin" cx="664" cy="206" r="3.5"/>
+<text x="762" y="150" class="key" text-anchor="start">汇合</text>
+<path d="M210 368L184 443" class="guide"/>
+<circle class="pin" cx="210" cy="368" r="3.5"/>
+<text x="184" y="464" class="key" text-anchor="middle">动作</text>
+<path d="M996 408L1008 386" class="guide"/>
+<circle class="pin" cx="996" cy="408" r="3.5"/>
+<text x="1018" y="391" class="key" text-anchor="start">守卫条件</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">三条路径并行执行。汇合条等待全部结果，菱形再根据是否存在问题选择一个出口。</text>
+</svg>

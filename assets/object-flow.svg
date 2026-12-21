@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="object-flow-title object-flow-desc">
+<title id="object-flow-title">从源文件到预览图</title>
+<desc id="object-flow-desc">解析源文件得到文档模型，渲染生成预览图。对象节点记录数据在各步之间的状态。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="object-flow-open" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M1 1 9 5 1 9"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">从源文件到预览图</text>
+<text x="1068" y="68" class="stage" text-anchor="end">活动图  /  对象流</text>
+<path d="M52 96H1068" class="rule"/>
+<g transform="translate(64 238)">
+  <rect y="-28" width="156" height="56" rx="8"/>
+  <text x="78" y="5" text-anchor="middle">选择源文件</text>
+</g>
+<rect x="316" y="210" width="152" height="56" rx="0"/>
+<text x="392" y="233" text-anchor="middle">源文件</text>
+<text x="392" y="253" class="stage" text-anchor="middle">[已选择]</text>
+<g transform="translate(564 238)">
+  <rect y="-28" width="164" height="56" rx="8"/>
+  <text x="82" y="-3" text-anchor="middle">解析文档</text>
+  <text x="82" y="17" class="small" text-anchor="middle">提取内容与格式</text>
+</g>
+<rect x="836" y="210" width="186" height="56" rx="0"/>
+<text x="929" y="233" text-anchor="middle">文档模型</text>
+<text x="929" y="253" class="stage" text-anchor="middle">[已解析]</text>
+<g transform="translate(836 474)">
+  <rect y="-28" width="186" height="56" rx="8"/>
+  <text x="93" y="-3" text-anchor="middle">渲染页面</text>
+  <text x="93" y="17" class="small" text-anchor="middle">按目标尺寸绘制</text>
+</g>
+<rect x="568" y="446" width="156" height="56" rx="0"/>
+<text x="646" y="469" text-anchor="middle">预览图</text>
+<text x="646" y="489" class="stage" text-anchor="middle">[已渲染]</text>
+<g transform="translate(316 474)">
+  <rect y="-28" width="152" height="56" rx="8"/>
+  <text x="76" y="5" text-anchor="middle">保存预览</text>
+</g>
+<rect x="64" y="446" width="156" height="56" rx="0"/>
+<text x="142" y="469" text-anchor="middle">预览图</text>
+<text x="142" y="489" class="stage" text-anchor="middle">[已缓存]</text>
+<path d="M220 238H316" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M468 238H564" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M728 238H836" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M929 266V446" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M836 474H724" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M568 474H468" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M316 474H220" class="async" marker-end="url(#object-flow-open)"/>
+<path d="M142 210L110 171" class="guide"/>
+<circle class="pin" cx="142" cy="210" r="3.5"/>
+<text x="110" y="162" class="key" text-anchor="middle">动作</text>
+<path d="M392 210L392 171" class="guide"/>
+<circle class="pin" cx="392" cy="210" r="3.5"/>
+<text x="392" y="162" class="key" text-anchor="middle">对象节点</text>
+<path d="M778 238L768 177" class="guide"/>
+<circle class="pin" cx="778" cy="238" r="3.5"/>
+<text x="768" y="168" class="key" text-anchor="middle">对象流</text>
+<path d="M374 264L290 325" class="guide"/>
+<circle class="pin" cx="374" cy="264" r="3.5"/>
+<text x="280" y="330" class="key" text-anchor="end">对象状态</text>
+<path d="M590 502L616 541" class="guide"/>
+<circle class="pin" cx="590" cy="502" r="3.5"/>
+<text x="616" y="562" class="key" text-anchor="middle">对象状态改变</text>
+<path d="M72 374H813" class="rule"/>
+<text x="78" y="360" class="stage" text-anchor="start">读取与解析</text>
+<text x="78" y="400" class="stage" text-anchor="start">渲染与保存</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">上排从左向右读，下排从右向左读。对象节点里的方括号表示对象在传递时所处的状态。</text>
+</svg>

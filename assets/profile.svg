@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="profile-title profile-desc">
+<title id="profile-title">为文件工具定义构造型</title>
+<desc id="profile-desc">文件服务扩展 Component，文件制品扩展 Artifact。两种构造型分别定义容量和加密属性。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">为文件工具定义构造型</text>
+<text x="1068" y="68" class="stage" text-anchor="end">剖面图  /  构造型扩展</text>
+<path d="M52 96H1068" class="rule"/>
+<path d="M52 188V146H240L256 162V188Z"/>
+<text x="154" y="174" text-anchor="middle">«profile» 文件工具</text>
+<rect x="52" y="188" width="552" height="364" rx="0"/>
+<rect x="100" y="214" width="364" height="126" rx="0"/>
+<text x="282" y="240" class="small" text-anchor="middle">«stereotype»</text>
+<text x="282" y="266" text-anchor="middle">文件服务</text>
+<path d="M100 286H464"/>
+<text x="282" y="316" class="stage" text-anchor="middle">maxSizeMB : Integer = 20</text>
+<path d="M464 274H774"/>
+<polygon fill="#39444e" points="774,265 790,274 774,283"/>
+<rect x="790" y="238" width="264" height="72" rx="0"/>
+<text x="922" y="267" class="small" text-anchor="middle">«metaclass»</text>
+<text x="922" y="291" text-anchor="middle">Component</text>
+<rect x="100" y="398" width="364" height="126" rx="0"/>
+<text x="282" y="424" class="small" text-anchor="middle">«stereotype»</text>
+<text x="282" y="450" text-anchor="middle">文件制品</text>
+<path d="M100 470H464"/>
+<text x="282" y="500" class="stage" text-anchor="middle">encrypted : Boolean = false</text>
+<path d="M464 458H774"/>
+<polygon fill="#39444e" points="774,449 790,458 774,467"/>
+<rect x="790" y="422" width="264" height="72" rx="0"/>
+<text x="922" y="451" class="small" text-anchor="middle">«metaclass»</text>
+<text x="922" y="475" text-anchor="middle">Artifact</text>
+<path d="M556 188L510 145" class="guide"/>
+<circle class="pin" cx="556" cy="188" r="3.5"/>
+<text x="510" y="136" class="key" text-anchor="middle">剖面边界</text>
+<path d="M464 248L506 215" class="guide"/>
+<circle class="pin" cx="464" cy="248" r="3.5"/>
+<text x="516" y="220" class="key" text-anchor="start">构造型</text>
+<path d="M716 274L706 211" class="guide"/>
+<circle class="pin" cx="716" cy="274" r="3.5"/>
+<text x="706" y="202" class="key" text-anchor="middle">扩展关系</text>
+<path d="M922 238L972 183" class="guide"/>
+<circle class="pin" cx="922" cy="238" r="3.5"/>
+<text x="972" y="174" class="key" text-anchor="middle">元类</text>
+<path d="M444 506L720 563" class="guide"/>
+<circle class="pin" cx="444" cy="506" r="3.5"/>
+<text x="730" y="568" class="key" text-anchor="start">构造型属性</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">实心三角指向被扩展的元类。应用构造型后，组件可以记录文件上限，制品可以记录是否加密。</text>
+</svg>

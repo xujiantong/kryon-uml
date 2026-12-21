@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="packages-title packages-desc">
+<title id="packages-title">文件工具的包依赖</title>
+<desc id="packages-desc">界面使用转换包并私有导入公共类型。转换包公开导入格式和公共类型，箭头都指向提供方。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="packages-open" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M1 1 9 5 1 9"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">文件工具的包依赖</text>
+<text x="1068" y="68" class="stage" text-anchor="end">包图  /  包间依赖</text>
+<path d="M52 96H1068" class="rule"/>
+<path d="M60 264v-32h104l12 10v22Z"/>
+<text x="112" y="253" class="stage" text-anchor="middle">界面</text>
+<rect x="60" y="264" width="216" height="104" rx="0"/>
+<rect x="88" y="290" width="160" height="52" rx="0"/>
+<text x="168" y="321" text-anchor="middle">预览窗口</text>
+<path d="M452 204v-32h104l12 10v22Z"/>
+<text x="504" y="193" class="stage" text-anchor="middle">转换</text>
+<rect x="452" y="204" width="216" height="104" rx="0"/>
+<rect x="480" y="230" width="160" height="52" rx="0"/>
+<text x="560" y="261" text-anchor="middle">转换器</text>
+<path d="M844 264v-32h104l12 10v22Z"/>
+<text x="896" y="253" class="stage" text-anchor="middle">格式</text>
+<rect x="844" y="264" width="216" height="104" rx="0"/>
+<rect x="872" y="290" width="160" height="52" rx="0"/>
+<text x="952" y="321" text-anchor="middle">格式描述</text>
+<path d="M452 458v-32h104l12 10v22Z"/>
+<text x="504" y="447" class="stage" text-anchor="middle">公共类型</text>
+<rect x="452" y="458" width="216" height="104" rx="0"/>
+<rect x="480" y="484" width="160" height="52" rx="0"/>
+<text x="560" y="515" text-anchor="middle">文档模型</text>
+<path d="M276 298H356Q364 298 364 290V264Q364 256 372 256H452" class="reply" marker-end="url(#packages-open)"/>
+<text x="324" y="286" class="small" text-anchor="middle">«use»</text>
+<path d="M668 256H748Q756 256 756 264V290Q756 298 764 298H844" class="reply" marker-end="url(#packages-open)"/>
+<text x="710" y="244" class="small" text-anchor="middle">«import»</text>
+<path d="M560 308V426" class="reply" marker-end="url(#packages-open)"/>
+<text x="572" y="390" class="small" text-anchor="start">«import»</text>
+<path d="M168 368V502Q168 510 176 510H452" class="reply" marker-end="url(#packages-open)"/>
+<text x="310" y="498" class="small" text-anchor="middle">«access»</text>
+<path d="M134 232L194 165" class="guide"/>
+<circle class="pin" cx="134" cy="232" r="3.5"/>
+<text x="204" y="170" class="key" text-anchor="start">包名</text>
+<path d="M952 342L962 431" class="guide"/>
+<circle class="pin" cx="952" cy="342" r="3.5"/>
+<text x="962" y="452" class="key" text-anchor="middle">包内成员</text>
+<path d="M374 510L368 553" class="guide"/>
+<circle class="pin" cx="374" cy="510" r="3.5"/>
+<text x="368" y="574" class="key" text-anchor="middle">私有导入</text>
+<path d="M746 256L816 163" class="guide"/>
+<circle class="pin" cx="746" cy="256" r="3.5"/>
+<text x="826" y="168" class="key" text-anchor="start">公共导入</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">«import» 允许公开导入，«access» 只在当前包内引入成员。两者都指向提供成员的包。</text>
+</svg>

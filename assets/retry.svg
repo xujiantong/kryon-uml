@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="retry-title retry-desc">
+<title id="retry-title">失败后的重试策略</title>
+<desc id="retry-desc">每次失败后检查已重试次数。次数不足两次时重新执行，否则进入失败状态。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="retry-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">失败后的重试策略</text>
+<text x="1068" y="68" class="stage" text-anchor="end">状态机图  /  重试上限</text>
+<path d="M52 96H1068" class="rule"/>
+<g transform="translate(76 232)"><circle r="9" class="dot"/></g>
+<path d="M85 232H268" marker-end="url(#retry-head)"/>
+<text x="174" y="220" class="small" text-anchor="middle">/ 重试次数 = 0</text>
+<g transform="translate(268 232)">
+  <rect y="-28" width="168" height="56" rx="8"/>
+  <text x="84" y="5" text-anchor="middle">执行中</text>
+</g>
+<path d="M436 232H824" marker-end="url(#retry-head)"/>
+<text x="630" y="220" class="small" text-anchor="middle">处理成功</text>
+<g transform="translate(824 232)">
+  <rect y="-28" width="160" height="56" rx="8"/>
+  <text x="80" y="5" text-anchor="middle">已完成</text>
+</g>
+<path d="M984 232H1029" marker-end="url(#retry-head)"/>
+<g transform="translate(1040 232)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M352 260V380" marker-end="url(#retry-head)"/>
+<text x="364" y="322" class="small" text-anchor="start">处理失败</text>
+<g transform="translate(352 422)">
+  <path d="M-52 0 0 -42 52 0 0 42Z"/>
+  <text x="0" y="-5" text-anchor="middle">还能</text>
+  <text x="0" y="18" text-anchor="middle">重试？</text>
+</g>
+<path d="M404 422H592" marker-end="url(#retry-head)"/>
+<text x="500" y="410" class="small" text-anchor="middle">[重试次数 ≥ 2]</text>
+<g transform="translate(592 422)">
+  <rect y="-28" width="168" height="56" rx="8"/>
+  <text x="84" y="5" text-anchor="middle">已失败</text>
+</g>
+<path d="M760 422H824" marker-end="url(#retry-head)"/>
+<text x="792" y="410" class="small" text-anchor="middle">归档</text>
+<g transform="translate(824 422)">
+  <rect y="-28" width="160" height="56" rx="8"/>
+  <text x="80" y="5" text-anchor="middle">已归档</text>
+</g>
+<path d="M984 422H1029" marker-end="url(#retry-head)"/>
+<g transform="translate(1040 422)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M352 464V546Q352 554 344 554H146Q138 554 138 546V450" marker-end="url(#retry-head)"/>
+<text x="244" y="542" class="small" text-anchor="middle">[重试次数 &lt; 2] / 次数加 1</text>
+<g transform="translate(62 422)">
+  <rect y="-28" width="152" height="56" rx="8"/>
+  <text x="76" y="-3" text-anchor="middle">等待重试</text>
+  <text x="76" y="17" class="small" text-anchor="middle">延迟 2 秒</text>
+</g>
+<path d="M138 394V316Q138 308 146 308H288Q296 308 296 300V260" marker-end="url(#retry-head)"/>
+<text x="214" y="296" class="small" text-anchor="middle">after(2 s)</text>
+<path d="M208 204L188 159" class="guide"/>
+<circle class="pin" cx="208" cy="204" r="3.5"/>
+<text x="188" y="150" class="key" text-anchor="middle">初始化动作</text>
+<path d="M518 386L566 349" class="guide"/>
+<circle class="pin" cx="518" cy="386" r="3.5"/>
+<text x="566" y="340" class="key" text-anchor="middle">守卫条件</text>
+<path d="M204 312L174 353" class="guide"/>
+<circle class="pin" cx="204" cy="312" r="3.5"/>
+<text x="184" y="358" class="key" text-anchor="start">时间事件</text>
+<path d="M676 450L670 519" class="guide"/>
+<circle class="pin" cx="676" cy="450" r="3.5"/>
+<text x="670" y="540" class="key" text-anchor="middle">失败状态</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">重试次数从 0 开始，失败后最多重试两次。每次重试前等待 2 秒，最多执行三次。</text>
+</svg>

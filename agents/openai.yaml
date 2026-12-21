@@ -1,0 +1,4 @@
+interface:
+  display_name: "kryon-uml · 白底细线 UML"
+  short_description: "按 Ocebit 白底细线规范绘制、重绘和检查可编辑 UML 矢量图"
+  default_prompt: "用 $kryon-uml 画一张异步导出报表的时序图，标明任务编号、立即返回和完成通知，交付可编辑 SVG。"

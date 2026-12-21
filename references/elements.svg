@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1340" viewBox="0 0 1120 1340" role="img" aria-labelledby="atlas-title atlas-desc">
+<title id="atlas-title">白底细线 · UML 元素图鉴</title>
+<desc id="atlas-desc">按 Ocebit 图鉴顺序排列的 24 种符号与语义。每个符号使用独立的 168 × 88 坐标系。</desc>
+<style>
+svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision; font: 12px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif }
+text { stroke: none }
+text:not([fill]) { fill: #252e37 }
+.name { font-size: 15px; font-weight: 600 }
+.rule { stroke: #dce1e4; stroke-width: 1 }
+</style>
+<rect width="1120" height="1340" fill="white"/>
+<text x="52" y="70" font-size="34" font-weight="700">UML 元素图鉴</text>
+<text x="1068" y="68" text-anchor="end" font-size="14" font-weight="600" fill="#505d67">白底细线  /  24 种</text>
+<g id="glyph-1" transform="translate(52 96)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">初始节点</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><circle cx="84" cy="44" r="9" fill="#18212a" stroke="none"></circle></svg>
+<text x="164" y="126" fill="#505d67">标记活动从哪里开始。</text>
+</g>
+<g id="glyph-2" transform="translate(396 96)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">动作</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><rect x="12" y="16" width="144" height="56" rx="8"></rect><text x="84" y="41" font-size="15" font-weight="600">读取文件</text><text x="84" y="61" fill="#505d67">检查格式与完整性</text></g></svg>
+<text x="164" y="126" fill="#505d67">写明要执行的操作，第二行补充输入或结果。</text>
+</g>
+<g id="glyph-3" transform="translate(740 96)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">决策节点</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M40 44 84 8 128 44 84 80Z"></path><text x="84" y="49" font-size="15" font-weight="600">通过？</text></g></svg>
+<text x="164" y="126" fill="#505d67">根据条件选择一条路径，出口处写明判断条件。</text>
+</g>
+<g id="glyph-4" transform="translate(52 250)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">合并节点</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M66 44 84 29 102 44 84 59Z M36 44H66 M84 10V29 M102 44H132"></path><path d="M58 40.5 66 44 58 47.5Z M80.5 21H87.5L84 29Z" fill="#39444e" stroke="none"></path><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g></svg>
+<text x="164" y="126" fill="#505d67">把互斥的路径接回主线，任意一条到达即可继续。</text>
+</g>
+<g id="glyph-5" transform="translate(396 250)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">分叉</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M84 14V74" stroke="#18212a" stroke-width="8"></path><path d="M36 44H80 M88 24H132 M88 64H132"></path><g transform="translate(-52 0)"><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g><g transform="translate(0 -20)"><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g><g transform="translate(0 20)"><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g></g></svg>
+<text x="164" y="126" fill="#505d67">让多个操作同时开始。</text>
+</g>
+<g id="glyph-6" transform="translate(740 250)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">汇合</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M84 14V74" stroke="#18212a" stroke-width="8"></path><path d="M36 24H80 M36 64H80 M88 44H132"></path><g transform="translate(-52 -20)"><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g><g transform="translate(-52 20)"><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g></svg>
+<text x="164" y="126" fill="#505d67">等待并行路径都完成后再继续。</text>
+</g>
+<g id="glyph-7" transform="translate(52 404)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">活动终点</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><circle cx="84" cy="44" r="11"></circle><circle cx="84" cy="44" r="7" stroke="none" fill="#18212a"></circle></g></svg>
+<text x="164" y="126" fill="#505d67">到达后结束整个活动，包括仍在执行的分支。</text>
+</g>
+<g id="glyph-8" transform="translate(396 404)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">补充说明</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path stroke-dasharray="4 4" d="M84 54V78"></path><rect x="22" y="14" width="124" height="40" rx="8" stroke-dasharray="4 4"></rect><text x="84" y="38">限单个文件</text></g></svg>
+<text x="164" y="126" fill="#505d67">本风格用虚线框补充局部限制，引线指向相关节点。</text>
+</g>
+<g id="glyph-9" transform="translate(740 404)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">控制流与条件</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g transform="translate(0 10)"><path d="M36 44H132"></path><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path><text x="84" y="32">[通过]</text></g></svg>
+<text x="164" y="126" fill="#505d67">沿箭头前进，方括号中的条件决定能否走这条路。</text>
+</g>
+<g id="glyph-10" transform="translate(52 558)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">参与者与生命线</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><rect x="24" y="8" width="120" height="36" rx="8"></rect><text x="84" y="31" font-size="15" font-weight="600">预览服务</text><path d="M84 44V84" stroke-dasharray="4 4"></path></g></svg>
+<text x="164" y="126" fill="#505d67">顶部标明交互对象，垂直虚线沿时间向下延伸。</text>
+</g>
+<g id="glyph-11" transform="translate(396 558)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">执行条</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M84 4V84" stroke-dasharray="4 4"></path><rect x="78" y="20" width="12" height="48" fill="white"></rect></g></svg>
+<text x="164" y="126" fill="#505d67">表示参与者执行某项操作的时间区间。</text>
+</g>
+<g id="glyph-12" transform="translate(740 558)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">同步调用</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132"></path><path d="M124 40.5 132 44 124 47.5Z" fill="#39444e" stroke="none"></path></g></svg>
+<text x="164" y="126" fill="#505d67">发送请求后等待接收方返回。</text>
+</g>
+<g id="glyph-13" transform="translate(52 712)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">异步消息</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132"></path><path d="M124 40 132 44 124 48"></path></g></svg>
+<text x="164" y="126" fill="#505d67">发出消息后，发送方可以继续执行。</text>
+</g>
+<g id="glyph-14" transform="translate(396 712)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">返回消息</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g transform="rotate(180 84 44)"><path d="M36 44H132" stroke-dasharray="4 4"></path><path d="M124 40 132 44 124 48"></path></g></svg>
+<text x="164" y="126" fill="#505d67">把调用结果送回发起方。</text>
+</g>
+<g id="glyph-15" transform="translate(740 712)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">状态轨迹</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><path d="M20 64H60V44H108V24H148"></path></svg>
+<text x="164" y="126" fill="#505d67">水平段表示状态持续，竖直段表示状态切换。</text>
+</g>
+<g id="glyph-16" transform="translate(52 866)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">持续时间约束</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 62V48H132V62"></path><text x="84" y="36">{≤ 4 s}</text></g></svg>
+<text x="164" y="126" fill="#505d67">用括线标明计时区间，注明允许的时长。</text>
+</g>
+<g id="glyph-17" transform="translate(396 866)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">参与者与用例</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><circle cx="24" cy="23" r="8"></circle><path d="M24 31V54M10 40H60M10 72 24 54 38 72"></path><ellipse cx="108" cy="40" rx="48" ry="22"></ellipse><text x="108" y="44">导出文件</text></g></svg>
+<text x="164" y="126" fill="#505d67">小人表示外部角色，</text>
+<text x="164" y="142" fill="#505d67">椭圆表示这个角色希望系统完成的任务。</text>
+</g>
+<g id="glyph-18" transform="translate(740 866)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">类</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><rect x="18" y="6" width="132" height="76"></rect><path d="M18 32H150M18 57H150"></path><text x="84" y="24" font-weight="600">文档</text><text x="28" y="49" text-anchor="start">− 标题 : String</text><text x="28" y="74" text-anchor="start">+ 保存()</text></g></svg>
+<text x="164" y="126" fill="#505d67">从上到下依次写类名、属性和操作，空白分区可以省略。</text>
+</g>
+<g id="glyph-19" transform="translate(52 1020)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">关联</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132"></path><text x="42" y="34">1</text><text x="122" y="34">0..*</text></g></svg>
+<text x="164" y="126" fill="#505d67">实线连接有关联的类。两端的数字表示能关联多少个实例。</text>
+</g>
+<g id="glyph-20" transform="translate(396 1020)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">依赖</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132" stroke-dasharray="4 4"></path><path d="M124 40 132 44 124 48"></path></g></svg>
+<text x="164" y="126" fill="#505d67">虚线开口箭头指向被使用的一方，</text>
+<text x="164" y="142" fill="#505d67">例如预览服务依赖文件读取接口。</text>
+</g>
+<g id="glyph-21" transform="translate(740 1020)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">泛化</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132"></path><path d="M132 44 116 35V53Z" fill="white"></path></g></svg>
+<text x="164" y="126" fill="#505d67">实线空心三角指向父类，</text>
+<text x="164" y="142" fill="#505d67">例如 PDF 导出器继承基础导出器。</text>
+</g>
+<g id="glyph-22" transform="translate(52 1174)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">实现</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132" stroke-dasharray="4 4"></path><path d="M132 44 116 35V53Z" fill="white"></path></g></svg>
+<text x="164" y="126" fill="#505d67">虚线空心三角指向接口或其他规约，另一端负责实现它。</text>
+</g>
+<g id="glyph-23" transform="translate(396 1174)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">聚合</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132"></path><path d="M36 44 50 36 64 44 50 52Z" fill="white"></path></g></svg>
+<text x="164" y="126" fill="#505d67">空心菱形位于整体一端。</text>
+<text x="164" y="142" fill="#505d67">移除收藏夹后，文档仍能独立存在。</text>
+</g>
+<g id="glyph-24" transform="translate(740 1174)" text-anchor="middle">
+<path d="M0 0H328" class="rule"/>
+<text class="name" x="164" y="107">组合</text>
+<svg x="80" y="4" width="168" height="88" viewBox="0 0 168 88" aria-hidden="true" fill="none" stroke="#39444e" stroke-width="1.5" stroke-linejoin="round" text-anchor="middle"><g><path d="M36 44H132"></path><path d="M36 44 50 36 64 44 50 52Z" fill="#39444e"></path></g></svg>
+<text x="164" y="126" fill="#505d67">实心菱形位于整体一端。</text>
+<text x="164" y="142" fill="#505d67">删除文档时，它拥有的页面也随之删除。</text>
+</g>
+</svg>

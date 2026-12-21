@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="communication-title communication-desc">
+<title id="communication-title">预览任务的对象协作</title>
+<desc id="communication-desc">沿对象之间的链读取消息编号。创建、执行和销毁依次为 1、2、3，渲染与缓存属于执行期间的嵌套消息。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="communication-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+  <marker id="communication-open" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M1 1 9 5 1 9"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">预览任务的对象协作</text>
+<text x="1068" y="68" class="stage" text-anchor="end">通信图  /  消息编号</text>
+<path d="M52 96H1068" class="rule"/>
+<rect x="132" y="148" width="228" height="64" rx="6"/>
+<text x="246" y="185" class="object" text-anchor="middle">ui : Client</text>
+<rect x="132" y="422" width="228" height="64" rx="6"/>
+<text x="246" y="459" class="object" text-anchor="middle">task : PreviewTask</text>
+<rect x="790" y="422" width="228" height="64" rx="6"/>
+<text x="904" y="459" class="object" text-anchor="middle">r : Renderer</text>
+<path d="M246 212V422M360 454H790"/>
+<path d="M290 232V270" class="reply" marker-end="url(#communication-open)"/>
+<path d="M290 294V330" marker-end="url(#communication-head)"/>
+<path d="M290 362V400" marker-end="url(#communication-head)"/>
+<text x="312" y="255" class="stage" text-anchor="start">1  «create»</text>
+<text x="312" y="317" class="stage" text-anchor="start">2  run(file)</text>
+<text x="312" y="384" class="stage" text-anchor="start">3  «destroy»</text>
+<path d="M448 412H694" marker-end="url(#communication-head)"/>
+<text x="570" y="400" class="stage" text-anchor="middle">2.1  render(file)</text>
+<path d="M448 496H694" class="async" marker-end="url(#communication-open)"/>
+<text x="570" y="524" class="stage" text-anchor="middle">2.2  cache(bitmap)</text>
+<path d="M140 174L104 179" class="guide"/>
+<circle class="pin" cx="140" cy="174" r="3.5"/>
+<text x="94" y="184" class="key" text-anchor="end">对象</text>
+<path d="M246 318L156 317" class="guide"/>
+<circle class="pin" cx="246" cy="318" r="3.5"/>
+<text x="146" y="322" class="key" text-anchor="end">链</text>
+<path d="M316 296L584 259" class="guide"/>
+<circle class="pin" cx="316" cy="296" r="3.5"/>
+<text x="594" y="264" class="key" text-anchor="start">消息序号</text>
+<path d="M658 412L738 349" class="guide"/>
+<circle class="pin" cx="658" cy="412" r="3.5"/>
+<text x="748" y="354" class="key" text-anchor="start">同步消息</text>
+<path d="M658 496L762 541" class="guide"/>
+<circle class="pin" cx="658" cy="496" r="3.5"/>
+<text x="772" y="546" class="key" text-anchor="start">异步消息</text>
+<path d="M245 486L236 539" class="guide"/>
+<circle class="pin" cx="245" cy="486" r="3.5"/>
+<text x="236" y="560" class="key" text-anchor="middle">接收对象</text>
+<text x="830" y="181" class="small" text-anchor="middle">1 → 2 → 2.1 → 2.2 → 3</text>
+<text x="830" y="151" class="stage" text-anchor="middle">消息顺序</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">实线连接通信对象。2.1、2.2 是处理消息 2 时发出的嵌套消息，返回值在配套顺序图中展开。</text>
+</svg>

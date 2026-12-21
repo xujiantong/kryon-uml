@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="alt-title alt-desc">
+<title id="alt-title">按缓存结果返回预览</title>
+<desc id="alt-desc">alt 框内的两条路径互斥。命中缓存时直接返回，未命中时先请求渲染。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="alt-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+  <marker id="alt-open" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M1 1 9 5 1 9"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">按缓存结果返回预览</text>
+<text x="1068" y="68" class="stage" text-anchor="end">顺序图  /  条件片段</text>
+<path d="M52 96H1068" class="rule"/>
+<rect x="75" y="122" width="210" height="48" rx="6"/>
+<text x="180" y="152" class="object" text-anchor="middle">ui : Client</text>
+<path d="M180 170V584" class="dash"/>
+<rect x="447" y="122" width="210" height="48" rx="6"/>
+<text x="552" y="152" class="object" text-anchor="middle">p : PreviewService</text>
+<path d="M552 170V584" class="dash"/>
+<rect x="815" y="122" width="210" height="48" rx="6"/>
+<text x="920" y="152" class="object" text-anchor="middle">r : Renderer</text>
+<path d="M920 170V584" class="dash"/>
+<rect x="174" y="194" width="12" height="382" rx="0"/>
+<rect x="546" y="220" width="12" height="328" rx="0"/>
+<path d="M186 220H546" marker-end="url(#alt-head)"/>
+<text x="366" y="209" class="stage" text-anchor="middle">preview(id)</text>
+<path d="M88 248h946v320h-946Z M88 276h44l12 -12v-16"/>
+<text x="112" y="267" class="stage" text-anchor="middle">alt</text>
+<path d="M88 360H1034" class="dash"/>
+<text x="242" y="276" class="small" text-anchor="start">[缓存命中]</text>
+<text x="242" y="390" class="small" text-anchor="start">[缓存未命中]</text>
+<path d="M546 326H186" class="reply" marker-end="url(#alt-open)"/>
+<text x="366" y="315" class="stage" text-anchor="middle">cachedPreview</text>
+<rect x="914" y="422" width="12" height="56" rx="0"/>
+<path d="M558 422H914" marker-end="url(#alt-head)"/>
+<text x="736" y="411" class="stage" text-anchor="middle">render(id)</text>
+<path d="M914 478H558" class="reply" marker-end="url(#alt-open)"/>
+<text x="736" y="467" class="stage" text-anchor="middle">bitmap</text>
+<path d="M546 548H186" class="reply" marker-end="url(#alt-open)"/>
+<text x="366" y="537" class="stage" text-anchor="middle">newPreview</text>
+<path d="M106 248L94 211" class="guide"/>
+<circle class="pin" cx="106" cy="248" r="3.5"/>
+<text x="94" y="202" class="key" text-anchor="middle">互斥片段</text>
+<path d="M316 273L426 277" class="guide"/>
+<circle class="pin" cx="316" cy="273" r="3.5"/>
+<text x="436" y="282" class="key" text-anchor="start">守卫条件</text>
+<path d="M844 360L784 311" class="guide"/>
+<circle class="pin" cx="844" cy="360" r="3.5"/>
+<text x="784" y="302" class="key" text-anchor="middle">分支分隔线</text>
+<path d="M926 468L965 511" class="guide"/>
+<circle class="pin" cx="926" cy="468" r="3.5"/>
+<text x="975" y="516" class="key" text-anchor="start">执行条</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">一次请求只执行一个分支。命中缓存时不会调用渲染器，缓存未命中时才执行第二组消息。</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="ownership-title ownership-desc">
+<title id="ownership-title">文档、页面与收藏夹</title>
+<desc id="ownership-desc">收藏夹聚合文档，文档拥有页面，作者与文档通过关联相连。关系两端的数字给出多重性。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">文档、页面与收藏夹</text>
+<text x="1068" y="68" class="stage" text-anchor="end">类图  /  聚合与组合</text>
+<path d="M52 96H1068" class="rule"/>
+<rect x="50" y="216" width="228" height="172" rx="0"/>
+<text x="164" y="244" text-anchor="middle">收藏夹</text>
+<path d="M50 260h228"/>
+<text x="64" y="288" class="stage" text-anchor="start">− 名称 : String</text>
+<text x="64" y="312" class="stage" text-anchor="start">− 创建时间 : Date</text>
+<path d="M50 324h228"/>
+<text x="64" y="352" class="stage" text-anchor="start">+ 添加(文档)</text>
+<text x="64" y="376" class="stage" text-anchor="start">+ 移除(文档)</text>
+<rect x="446" y="216" width="228" height="172" rx="0"/>
+<text x="560" y="244" text-anchor="middle">文档</text>
+<path d="M446 260h228"/>
+<text x="460" y="288" class="stage" text-anchor="start">− 标题 : String</text>
+<text x="460" y="312" class="stage" text-anchor="start">− 版本 : Integer</text>
+<path d="M446 324h228"/>
+<text x="460" y="352" class="stage" text-anchor="start">+ 新建页面()</text>
+<text x="460" y="376" class="stage" text-anchor="start">+ 保存()</text>
+<rect x="842" y="216" width="228" height="172" rx="0"/>
+<text x="956" y="244" text-anchor="middle">页面</text>
+<path d="M842 260h228"/>
+<text x="856" y="288" class="stage" text-anchor="start">− 页码 : Integer</text>
+<text x="856" y="312" class="stage" text-anchor="start">− 内容 : String</text>
+<path d="M842 324h228"/>
+<text x="856" y="352" class="stage" text-anchor="start">+ 渲染()</text>
+<text x="856" y="376" class="stage" text-anchor="start">+ 复制()</text>
+<path d="M278 302 292 294 306 302 292 310Z M306 302H446"/>
+<polygon points="674,302 688,294 702,302 688,310" fill="#39444e"/>
+<path d="M702 302H842"/>
+<text x="300" y="282" class="small" text-anchor="middle">0..*</text>
+<text x="426" y="282" class="small" text-anchor="middle">0..*</text>
+<text x="362" y="328" class="stage" text-anchor="middle">收藏</text>
+<text x="696" y="282" class="small" text-anchor="middle">1</text>
+<text x="822" y="282" class="small" text-anchor="middle">1..*</text>
+<text x="758" y="328" class="stage" text-anchor="middle">拥有</text>
+<path d="M560 388V468"/>
+<text x="576" y="410" class="small" text-anchor="start">0..*</text>
+<text x="576" y="456" class="small" text-anchor="start">1</text>
+<text x="502" y="432" class="stage" text-anchor="middle">撰写</text>
+<rect x="446" y="468" width="228" height="84" rx="0"/>
+<text x="560" y="496" text-anchor="middle">作者</text>
+<path d="M446 512h228"/>
+<text x="460" y="540" class="stage" text-anchor="start">− 姓名 : String</text>
+<path d="M290 294L294 167" class="guide"/>
+<circle class="pin" cx="290" cy="294" r="3.5"/>
+<text x="294" y="158" class="key" text-anchor="middle">共享聚合</text>
+<path d="M688 294L687 167" class="guide"/>
+<circle class="pin" cx="688" cy="294" r="3.5"/>
+<text x="687" y="158" class="key" text-anchor="middle">组合</text>
+<path d="M560 444L402 443" class="guide"/>
+<circle class="pin" cx="560" cy="444" r="3.5"/>
+<text x="392" y="448" class="key" text-anchor="end">关联</text>
+<path d="M817 265L794 219" class="guide"/>
+<circle class="pin" cx="817" cy="265" r="3.5"/>
+<text x="794" y="210" class="key" text-anchor="middle">多重性</text>
+<path d="M166 388L152 461" class="guide"/>
+<circle class="pin" cx="166" cy="388" r="3.5"/>
+<text x="152" y="482" class="key" text-anchor="middle">操作</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">空心菱形与实心菱形都靠近整体。移除收藏夹不删除文档，删除文档会删除它拥有的页面。</text>
+</svg>

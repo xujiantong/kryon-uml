@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="timing-title timing-desc">
+<title id="timing-title">预览任务的状态与耗时</title>
+<desc id="timing-desc">读取状态切换的时间点。处理用时 3 秒，排队和交付各用 1 秒，用户共等待 5 秒。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">预览任务的状态与耗时</text>
+<text x="1068" y="68" class="stage" text-anchor="end">定时图  /  耗时约束</text>
+<path d="M52 96H1068" class="rule"/>
+<path d="M244 198V544" class="rule"/>
+<text x="244" y="568" class="small" text-anchor="middle">0 s</text>
+<path d="M372 198V544" class="rule"/>
+<text x="372" y="568" class="small" text-anchor="middle">1 s</text>
+<path d="M500 198V544" class="rule"/>
+<text x="500" y="568" class="small" text-anchor="middle">2 s</text>
+<path d="M628 198V544" class="rule"/>
+<text x="628" y="568" class="small" text-anchor="middle">3 s</text>
+<path d="M756 198V544" class="rule"/>
+<text x="756" y="568" class="small" text-anchor="middle">4 s</text>
+<path d="M884 198V544" class="rule"/>
+<text x="884" y="568" class="small" text-anchor="middle">5 s</text>
+<path d="M1012 198V544" class="rule"/>
+<text x="1012" y="568" class="small" text-anchor="middle">6 s</text>
+<text x="194" y="238" class="stage" text-anchor="end">已交付</text>
+<path d="M218 232H1042" class="rule"/>
+<text x="194" y="322" class="stage" text-anchor="end">就绪</text>
+<path d="M218 316H1042" class="rule"/>
+<text x="194" y="406" class="stage" text-anchor="end">处理中</text>
+<path d="M218 400H1042" class="rule"/>
+<text x="194" y="490" class="stage" text-anchor="end">排队</text>
+<path d="M218 484H1042" class="rule"/>
+<path d="M244 484H372V400H756V316H884V232H1012"/>
+<path d="M372 196V174H756V196"/>
+<text x="564" y="160" text-anchor="middle">处理 3 s  {≤ 4 s}</text>
+<path d="M220 544H1042"/>
+<text x="308" y="470" class="small" text-anchor="middle">等待 1 s</text>
+<text x="386" y="444" class="small" text-anchor="start">开始处理</text>
+<text x="742" y="354" class="small" text-anchor="end">渲染完成</text>
+<text x="898" y="278" class="small" text-anchor="start">交付结果</text>
+<path d="M372 174L296 145" class="guide"/>
+<circle class="pin" cx="372" cy="174" r="3.5"/>
+<text x="286" y="150" class="key" text-anchor="end">持续时间约束</text>
+<path d="M144 316L106 313" class="guide"/>
+<circle class="pin" cx="144" cy="316" r="3.5"/>
+<text x="96" y="318" class="key" text-anchor="end">状态</text>
+<path d="M560 400L560 451" class="guide"/>
+<circle class="pin" cx="560" cy="400" r="3.5"/>
+<text x="560" y="472" class="key" text-anchor="middle">持续区间</text>
+<path d="M756 340L720 249" class="guide"/>
+<circle class="pin" cx="756" cy="340" r="3.5"/>
+<text x="710" y="254" class="key" text-anchor="end">状态切换</text>
+<path d="M918 544L931 505" class="guide"/>
+<circle class="pin" cx="918" cy="544" r="3.5"/>
+<text x="941" y="510" class="key" text-anchor="start">时间轴</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">任务排队 1 秒、处理 3 秒、等待交付 1 秒。处理耗时满足 4 秒上限，端到端耗时为 5 秒。</text>
+</svg>

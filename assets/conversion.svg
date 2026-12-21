@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="628" viewBox="0 0 1520 628" role="img" aria-labelledby="conversion-title conversion-desc">
+<title id="conversion-title">文件转换与导出</title>
+<desc id="conversion-desc">选择文件并校验。格式不支持时可重选，文件损坏时终止。按目标格式转换后可预览、导出、取消或更换文件。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    @media (max-width: 1300px) {
+      path,rect,circle { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="conversion-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">文件转换与导出</text>
+<text x="64" y="138" class="stage" text-anchor="start">选择源文件</text>
+<path d="M64 152H264" class="rule"/>
+<text x="300" y="138" class="stage" text-anchor="start">校验格式与内容</text>
+<path d="M300 152H568" class="rule"/>
+<text x="600" y="138" class="stage" text-anchor="start">按目标格式转换</text>
+<path d="M600 152H1004" class="rule"/>
+<text x="1024" y="138" class="stage" text-anchor="start">预览与导出</text>
+<path d="M1024 152H1468" class="rule"/>
+<path d="M49 348H62" marker-end="url(#conversion-head)"/>
+<path d="M98 348H120" marker-end="url(#conversion-head)"/>
+<path d="M264 348H300" marker-end="url(#conversion-head)"/>
+<path d="M444 348H464" marker-end="url(#conversion-head)"/>
+<path d="M568 348H600" marker-end="url(#conversion-head)"/>
+<text x="584" y="337" class="small" text-anchor="middle">[通过]</text>
+<path d="M516 306V228Q516 220 508 220H464" marker-end="url(#conversion-head)"/>
+<text x="528" y="268" class="small" text-anchor="start">[不支持]</text>
+<path d="M300 220H88Q80 220 80 228V333" marker-end="url(#conversion-head)"/>
+<path d="M192 376V448" class="dash"/>
+<path d="M516 390V448" marker-end="url(#conversion-head)"/>
+<text x="528" y="424" class="small" text-anchor="start">[已损坏]</text>
+<path d="M516 504V521" marker-end="url(#conversion-head)"/>
+<path d="M652 306V228Q652 220 660 220H760" marker-end="url(#conversion-head)"/>
+<text x="664" y="268" class="small" text-anchor="start">[PDF]</text>
+<path d="M704 348H760" marker-end="url(#conversion-head)"/>
+<text x="732" y="337" class="small" text-anchor="middle">[图片]</text>
+<path d="M652 390V468Q652 476 660 476H760" marker-end="url(#conversion-head)"/>
+<text x="664" y="424" class="small" text-anchor="start">[纯文本]</text>
+<path d="M944 220H976Q984 220 984 228V333" marker-end="url(#conversion-head)"/>
+<path d="M944 348H966" marker-end="url(#conversion-head)"/>
+<path d="M944 476H976Q984 476 984 468V363" marker-end="url(#conversion-head)"/>
+<path d="M1002 348H1024" marker-end="url(#conversion-head)"/>
+<path d="M1168 348H1196" marker-end="url(#conversion-head)"/>
+<path d="M1300 348H1340" marker-end="url(#conversion-head)"/>
+<text x="1320" y="337" class="small" text-anchor="middle">[导出]</text>
+<path d="M1452 348H1477" marker-end="url(#conversion-head)"/>
+<path d="M1248 306V248" marker-end="url(#conversion-head)"/>
+<text x="1260" y="276" class="small" text-anchor="start">[取消]</text>
+<path d="M1340 220H1389" marker-end="url(#conversion-head)"/>
+<path d="M1248 390V448" marker-end="url(#conversion-head)"/>
+<text x="1260" y="424" class="small" text-anchor="start">[换文件]</text>
+<path d="M1248 504V544Q1248 552 1240 552H88Q80 552 80 544V363" marker-end="url(#conversion-head)"/>
+<g transform="translate(40 348)"><circle r="9" class="dot"/></g>
+<g transform="translate(80 348)">
+  <path d="M-18 0 0 -15 18 0 0 15Z"/>
+</g>
+<g transform="translate(120 348)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="-3" text-anchor="middle">选择文件</text>
+  <text x="72" y="17" class="small" text-anchor="middle">从本地打开</text>
+</g>
+<g transform="translate(120 476)">
+  <rect y="-28" width="144" height="56" rx="8" class="dash"/>
+  <text x="72" y="-3" text-anchor="middle">输入限制</text>
+  <text x="72" y="17" class="small" text-anchor="middle">一次只处理一个文件</text>
+</g>
+<g transform="translate(300 348)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="-3" text-anchor="middle">读取文件</text>
+  <text x="72" y="17" class="small" text-anchor="middle">检查格式与完整性</text>
+</g>
+<g transform="translate(516 348)">
+  <path d="M-52 0 0 -42 52 0 0 42Z"/>
+  <text x="0" y="-3" text-anchor="middle">校验</text>
+  <text x="0" y="16" text-anchor="middle">结果？</text>
+</g>
+<g transform="translate(300 220)">
+  <rect y="-28" width="164" height="56" rx="8"/>
+  <text x="82" y="-3" text-anchor="middle">提示格式不支持</text>
+  <text x="82" y="17" class="small" text-anchor="middle">列出可用格式</text>
+</g>
+<g transform="translate(428 476)">
+  <rect y="-28" width="176" height="56" rx="8"/>
+  <text x="88" y="-3" text-anchor="middle">提示文件损坏</text>
+  <text x="88" y="17" class="small" text-anchor="middle">无法读取内容</text>
+</g>
+<g transform="translate(516 532)"><circle r="11"/><circle r="7" class="dot"/></g>
+<g transform="translate(652 348)">
+  <path d="M-52 0 0 -42 52 0 0 42Z"/>
+  <text x="0" y="-3" text-anchor="middle">目标</text>
+  <text x="0" y="16" text-anchor="middle">格式？</text>
+</g>
+<g transform="translate(760 220)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">生成 PDF</text>
+  <text x="92" y="17" class="small" text-anchor="middle">保留原始版式</text>
+</g>
+<g transform="translate(760 348)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">生成图片</text>
+  <text x="92" y="17" class="small" text-anchor="middle">逐页渲染为 PNG</text>
+</g>
+<g transform="translate(760 476)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">提取文本</text>
+  <text x="92" y="17" class="small" text-anchor="middle">仅保留文字内容</text>
+</g>
+<g transform="translate(984 348)">
+  <path d="M-18 0 0 -15 18 0 0 15Z"/>
+</g>
+<g transform="translate(1024 348)">
+  <rect y="-28" width="144" height="56" rx="8"/>
+  <text x="72" y="-3" text-anchor="middle">预览结果</text>
+  <text x="72" y="17" class="small" text-anchor="middle">检查输出内容</text>
+</g>
+<g transform="translate(1248 348)">
+  <path d="M-52 0 0 -42 52 0 0 42Z"/>
+  <text x="0" y="-3" text-anchor="middle">下一步</text>
+  <text x="0" y="16" text-anchor="middle">操作？</text>
+</g>
+<g transform="translate(1156 220)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">取消导出</text>
+  <text x="92" y="17" class="small" text-anchor="middle">清理临时文件</text>
+</g>
+<g transform="translate(1400 220)"><circle r="11"/><circle r="7" class="dot"/></g>
+<g transform="translate(1156 476)">
+  <rect y="-28" width="184" height="56" rx="8"/>
+  <text x="92" y="-3" text-anchor="middle">更换文件</text>
+  <text x="92" y="17" class="small" text-anchor="middle">清空本次选择</text>
+</g>
+<g transform="translate(1340 348)">
+  <rect y="-28" width="112" height="56" rx="8"/>
+  <text x="56" y="-3" text-anchor="middle">保存文件</text>
+  <text x="56" y="17" class="small" text-anchor="middle">写入本地</text>
+</g>
+<g transform="translate(1488 348)"><circle r="11"/><circle r="7" class="dot"/></g>
+<path d="M52 580H1468" class="rule"/>
+<text x="52" y="604" class="small" text-anchor="start">重选文件时重新执行校验。</text>
+<text x="760" y="604" class="small" text-anchor="middle">每次只生成一种目标格式。</text>
+<text x="1468" y="604" class="small" text-anchor="end">取消导出不会修改源文件。</text>
+</svg>

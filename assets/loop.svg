@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="664" viewBox="0 0 1120 664" role="img" aria-labelledby="loop-title loop-desc">
+<title id="loop-title">逐页读取文档</title>
+<desc id="loop-desc">loop 框里的消息按页重复，处理完最后一页后再返回全部内容。</desc>
+<defs>
+  <style>
+    svg { shape-rendering: geometricPrecision; text-rendering: geometricPrecision }
+    text { font: 600 15px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill: #252e37 }
+    .heading { font-size: 34px; font-weight: 700 }
+    .stage { font-size: 14px; fill: #505d67 }
+    .small { font-size: 12px; font-weight: 400; fill: #505d67 }
+    path,rect,circle,ellipse { fill: white; stroke: #39444e; stroke-width: 1.5 }
+    path { fill: none; stroke-linejoin: round }
+    .rule { stroke: #dce1e4; stroke-width: 1 }
+    .dot { fill: #18212a; stroke: none }
+    .dash,.reply { stroke-dasharray: 4 4 }
+    .object { text-decoration: underline }
+    .key { fill: #087e70; font-size: 15px }
+    .guide { stroke: #10887a; stroke-width: 1.25 }
+    .pin { fill: #10887a; stroke: none }
+    @media (max-width: 960px) {
+      path,rect,circle,ellipse { stroke-width: 1.8 }
+      text { font-size: 16px }
+      .stage { font-size: 15px }
+      .small { font-size: 13px }
+    }
+  </style>
+  <marker id="loop-head" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="8" refY="3.5" orient="auto">
+    <polygon points="0,0 8,3.5 0,7" fill="#39444e"/>
+  </marker>
+  <marker id="loop-open" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M1 1 9 5 1 9"/>
+  </marker>
+</defs>
+<rect width="100%" height="100%" style="stroke:none"/>
+<text x="52" y="70" class="heading" text-anchor="start">逐页读取文档</text>
+<text x="1068" y="68" class="stage" text-anchor="end">顺序图  /  循环片段</text>
+<path d="M52 96H1068" class="rule"/>
+<rect x="59" y="122" width="210" height="48" rx="6"/>
+<text x="164" y="152" class="object" text-anchor="middle">ui : Client</text>
+<path d="M164 170V584" class="dash"/>
+<rect x="391" y="122" width="210" height="48" rx="6"/>
+<text x="496" y="152" class="object" text-anchor="middle">doc : Document</text>
+<path d="M496 170V584" class="dash"/>
+<rect x="781" y="122" width="210" height="48" rx="6"/>
+<text x="886" y="152" class="object" text-anchor="middle">store : PageStore</text>
+<path d="M886 170V584" class="dash"/>
+<rect x="158" y="196" width="12" height="374" rx="0"/>
+<rect x="490" y="214" width="12" height="336" rx="0"/>
+<path d="M170 214H490" marker-end="url(#loop-head)"/>
+<text x="330" y="203" class="stage" text-anchor="middle">readAll(id)</text>
+<path d="M360 246h664v246h-664Z M360 274h44l12 -12v-16"/>
+<text x="384" y="265" class="stage" text-anchor="middle">loop</text>
+<text x="554" y="272" class="small" text-anchor="start">[page ≤ pageCount]</text>
+<rect x="880" y="312" width="12" height="62" rx="0"/>
+<path d="M502 312H880" marker-end="url(#loop-head)"/>
+<text x="691" y="301" class="stage" text-anchor="middle">readPage(id, page)</text>
+<path d="M880 374H502" class="reply" marker-end="url(#loop-open)"/>
+<text x="691" y="363" class="stage" text-anchor="middle">pageData</text>
+<rect x="496" y="446" width="12" height="32" rx="0"/>
+<path d="M502 408H582Q590 408 590 416V438Q590 446 582 446H508" marker-end="url(#loop-head)"/>
+<text x="608" y="428" class="stage" text-anchor="start">append(pageData) · page++</text>
+<path d="M490 550H170" class="reply" marker-end="url(#loop-open)"/>
+<text x="330" y="539" class="stage" text-anchor="middle">document</text>
+<path d="M382 274L266 281" class="guide"/>
+<circle class="pin" cx="382" cy="274" r="3.5"/>
+<text x="256" y="286" class="key" text-anchor="end">循环片段</text>
+<path d="M688 264L772 191" class="guide"/>
+<circle class="pin" cx="688" cy="264" r="3.5"/>
+<text x="782" y="196" class="key" text-anchor="start">循环条件</text>
+<path d="M826 374L934 343" class="guide"/>
+<circle class="pin" cx="826" cy="374" r="3.5"/>
+<text x="944" y="348" class="key" text-anchor="start">返回消息</text>
+<path d="M590 432L688 469" class="guide"/>
+<circle class="pin" cx="590" cy="432" r="3.5"/>
+<text x="698" y="474" class="key" text-anchor="start">自调用</text>
+<path d="M164 444L100 467" class="guide"/>
+<circle class="pin" cx="164" cy="444" r="3.5"/>
+<text x="90" y="472" class="key" text-anchor="end">外层调用</text>
+<path d="M52 612H1068" class="rule"/>
+<text x="52" y="642" class="stage" text-anchor="start">每一轮都读取并追加一页，然后递增页码。最后一次循环结束后，调用方只收到一份完整文档。</text>
+</svg>
