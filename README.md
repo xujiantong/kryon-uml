@@ -2,7 +2,7 @@
 
 # kryon-uml
 
-[![异步导出报表的时序图，展示请求受理、后台处理与完成通知](references/report-export.svg)](references/report-export.svg)
+[![文件转换与导出活动图，展示文件校验、格式选择、预览和导出](assets/conversion.svg)](assets/conversion.svg)
 
 </div>
 
@@ -22,9 +22,9 @@ git clone https://github.com/xujiantong/kryon-uml.git "${CODEX_HOME:-$HOME/.code
 
 ### 绘制第一张图
 
-在 Codex 新会话中输入 `$kryon-uml`，描述参与者、关键步骤和想突出的细节。下面这段提示词可以用来绘制首页的时序图。
+在 Codex 新会话中输入 `$kryon-uml`，说明要画的流程、分支条件和输出格式。试试用下面的提示词绘制首页的活动图。
 
-> $kryon-uml 画一张异步导出报表的时序图。界面提交筛选条件，导出服务立即返回 jobId，再把任务派发给后台。后台生成报表、登记下载地址后，用 jobId 和下载链接通知界面。标出界面可以继续操作的时刻，输出可编辑 SVG。
+> $kryon-uml 画一张从左到右的「文件转换与导出」活动图。每次选择一个文件，格式不支持时返回重选，文件损坏时提示并结束。校验通过后，在 PDF、图片和纯文本中选择一种格式转换。预览后可以保存、取消导出或更换文件。换文件后重新校验，取消时保留源文件。输出可编辑的 SVG。
 
 也可以让 Codex 直接读取现有材料。
 
@@ -40,7 +40,7 @@ git clone https://github.com/xujiantong/kryon-uml.git "${CODEX_HOME:-$HOME/.code
 
 ```sh
 python3 scripts/check_svg.py assets/*.svg references/*.svg
-python3 scripts/check_svg.py references/report-export.svg --preview /tmp/kryon-uml-preview
+python3 scripts/check_svg.py assets/conversion.svg --preview /tmp/kryon-uml-preview
 ```
 
 对照[绘图规范](references/Design.md)检查文字间距、箭头方向与裁切。新增模板时同步更新 [SKILL.md](SKILL.md#从内容确定图种) 中的索引。
